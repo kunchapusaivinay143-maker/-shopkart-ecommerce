@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>ShopKart — Online Shopping</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="top"><div class="logo">ShopKart<span>+</span></div><div class="search"><input id="search" placeholder="Search for products, brands and more"><button onclick="searchProducts()">🔍</button></div><div class="actions"><button onclick="openAccount()">👤 Login</button><button onclick="scrollToCart()">🛒 Cart <b id="cartCount">0</b></button></div></div></header>
+<nav id="categories"></nav>
+<section class="hero"><div><p>BIG SHOPPING DAYS</p><h1>Everything you need.<br><b>At amazing prices.</b></h1><button onclick="document.getElementById('products').scrollIntoView()">Shop Now →</button></div><div class="heroEmoji">🛍️</div></section>
+<main><div class="sectionHead"><h2 id="sectionTitle">Trending Products</h2><select id="sort" onchange="renderProducts()"><option value="default">Sort: Recommended</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Top Rated</option></select></div><div id="products" class="grid"></div>
+<section class="features"><div>🚚<b>Fast Delivery</b><small>Quick doorstep delivery</small></div><div>🔒<b>Secure Payments</b><small>100% protected checkout</small></div><div>↩️<b>Easy Returns</b><small>Hassle-free returns</small></div><div>⭐<b>Top Quality</b><small>Trusted products</small></div></section>
+<section id="cart" class="cart"><div class="sectionHead"><h2>Your Cart</h2><span id="total">₹0</span></div><div id="cartItems"></div><button class="checkout" onclick="checkout()">Proceed to Checkout</button></section></main>
+<div id="modal" class="modal hidden"><div class="modalBox"><button class="close" onclick="closeModal()">×</button><h2 id="modalTitle"></h2><div id="modalBody"></div></div></div>
+<footer><b>ShopKart</b><p>Flipkart-inspired demo shopping experience. Not affiliated with Flipkart.</p></footer>
+<script src="app.js"></script></body></html>
